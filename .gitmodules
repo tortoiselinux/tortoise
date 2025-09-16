@@ -1,0 +1,27 @@
+[submodule "iso"]
+	path = iso
+	url = git@github.com:tortoiselinux/iso.git
+[submodule "install"]
+	path = install
+	url = git@github.com:tortoiselinux/install.git
+[submodule "tortoise-repo"]
+	path = tortoise-repo
+	url = git@github.com:tortoiselinux/tortoise-repo.git
+[submodule "site/tortoiselinux"]
+	path = site/tortoiselinux
+	url = git@github.com:tortoiselinux/tortoiselinux.git
+[submodule "lib/tlib"]
+	path = lib/tlib
+	url = git@github.com:tortoiselinux/tlib.git
+[submodule "lib/lua-dialog"]
+	path = lib/lua-dialog
+	url = git@github.com:tortoiselinux/lua-dialog.git
+[submodule "tools/luar"]
+	path = tools/luar
+	url = git@github.com:tortoiselinux/luar.git
+[submodule "tools/turtle"]
+	path = tools/turtle
+	url = git@github.com:tortoiselinux/turtle.git
+[submodule "tools/tegg"]
+	path = tools/tegg
+	url = git@github.com:tortoiselinux/tegg.git

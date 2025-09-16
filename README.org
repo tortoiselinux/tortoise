@@ -1,0 +1,53 @@
+#+TITLE: TORTOISE LINUX ARCHIVES
+#+AUTHOR: Wellyton Barbosa Galdino
+#+DESCRIPTION: Central repo of tortoise development
+#+STARTUP: showeverything
+#+OPTIONS: toc:2
+
+* INTRODUCTION
+
+It started with a teenager who had nothing better to do, but was
+passionate enough about technology and Linux to not understand the
+trouble he was about to get himself into.
+
+Keep in mind that this project started this way and is currently still
+maintained by someone barely out of their teens. Don't expect great
+things from me or this project. I'm in it to learn and see for myself
+what I'm capable of, but I believe all of this can be useful to more
+people than just me, as a guide or perhaps even become something good
+enough to be used in everyday life.
+
+** WHAT IS TORTOISE?
+
+Tortoise is a simple Linux distribution based on Arch Linux and also
+uses its tools to build its ISO. What sets it apart from Arch Linux is
+that it has its own installer, which aims to speed up some aspects of
+the installation process by providing pre-configured configurations
+for the user. For those who like to configure every little thing,
+there are still ways to install the system the traditional way. But as
+of this writing (2025-09-16), none of this is completely ready. Some
+of these are just ideas, others are ready and need improvement.
+
+** TORTOISE GOALS
+
+My goals are:
+
+To create a distro that helps programmers and Linux enthusiasts in
+their daily lives.
+
+And that's it.
+
+** CONTRIBUTION GUIDE
+
+You can read in docs for more details about how you can help us with
+our goals. But here are a resume.
+
+You can:
+
+- Improve documentation
+- Report a Bug
+- Improve Source Code
+- Give suggestions
+
+For all of those things, you will found how in docs/CONTRIBUTING.org
+
